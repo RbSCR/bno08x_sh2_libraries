@@ -37,8 +37,8 @@ class I2CInterface : public CommInterface
 public:
   I2CInterface(const std::string & i2c_bus_file, uint8_t i2c_addr)
   : i2c_fd_(-1), i2c_bus_file_(i2c_bus_file), i2c_addr_(i2c_addr) {
-    std::cout << "Bus: " << i2c_bus_file_ << std::endl;
-    std::cout << "Address: 0x" << std::hex << static_cast<int>(i2c_addr_) << std::dec << std::endl;
+    DEBUG_LOG("BNO08x - I2C bus: " << i2c_bus_file_);
+    DEBUG_LOG("BNO08x - I2C address: " << std::hex << static_cast<int>(i2c_addr_) << std::dec);
     DEBUG_LOG("BNO08x - I2C Interface Created");
   }
 
