@@ -127,6 +127,15 @@ if(BUILD_TESTING)
     )
   endif()
 
+  ament_add_gtest(test_bno08x_helper
+    test/bno08x_helper_test.cpp
+  )
+  if(TARGET test_bno08x_helper)
+    target_include_directories(test_bno08x_helper PUBLIC
+      $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+    )
+  endif()
+
 
 endif()
 
